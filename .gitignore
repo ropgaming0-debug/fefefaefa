@@ -1,0 +1,20 @@
+# Temporary output folders
+moncifedits_uploads/
+moncifedits_output/
+*.mp4
+*.mp3
+*.wav
+*.avi
+*.mov
+
+# Python
+__pycache__/
+*.pyc
+
+# ML Models
+yolov8n.pt
+*.pt
+
+# Environments
+venv/
+.env
